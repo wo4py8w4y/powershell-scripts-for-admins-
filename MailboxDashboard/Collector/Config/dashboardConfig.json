@@ -1,0 +1,11 @@
+{
+  "Organization": "contoso.onmicrosoft.com",
+
+  "AppID": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+
+  "Thumbprint": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+
+  "CsvPath": "C:\\MailboxDashboard\\Mailboxes\\mailboxes.csv",
+
+  "HistoryJsonPath": "C:\\MailboxDashboard\\Web\\history.json"
+}

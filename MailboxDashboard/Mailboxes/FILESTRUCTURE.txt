@@ -1,0 +1,13 @@
+C:\MailboxDashboard\
+│
+├── Collector\
+│ ├── HistoryCollector.ps1
+│ └── Config\
+│ └── dashboardConfig.json
+│
+├── Web\
+│ └── history.json
+│
+├── Logs\
+│
+└── Mailboxes\
