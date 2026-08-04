@@ -1,0 +1,16 @@
+{
+  "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p": [
+    {
+      "Timestamp": "2026-08-03T05:49:21Z",
+      "PrimarySmtpAddress": "user@domain.com",
+      "DisplayName": "User Name",
+      "MailboxSizeGB": 14.2,
+      "ItemCount": 42051,
+      "ArchiveEnabled": true
+    },
+    {
+      "Timestamp": "2026-08-04T05:49:21Z",
+      "MailboxSizeGB": 14.5
+    }
+  ]
+}
